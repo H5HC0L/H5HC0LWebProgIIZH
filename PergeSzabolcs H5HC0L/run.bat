@@ -1,0 +1,1 @@
+docker run --rm --name webserver -p 8080:80 -v .\program:/var/www/html php:8.1-apache
